@@ -1,10 +1,27 @@
-import { Box, Flex, Text, Center, Image, Badge } from "native-base";
+import { Box, Flex, Text, Center, Image, Badge, FlatList } from "native-base";
 import { StyleSheet, StatusBar, SafeAreaView, ScrollView } from "react-native";
+import { useEffect, useState } from "react";
+import axios from "axios";
 import { Ionicons } from "@expo/vector-icons";
 import SearchBar from "../components/SearchBar";
 import RestoCard from "../components/RestoCard";
 
 const HomeStack = ({ navigation }) => {
+  const [restaurants, setRestaurants] = useState()
+
+  const fetchRestaurants = async () => {
+    try {
+      const _restaurants = await axios.get("https://b6ca-140-0-82-242.ap.ngrok.io/restaurants");
+      setRestaurants(_restaurants.data);
+    } catch (err) {
+      console.log(err);
+    }
+  }
+
+  useEffect(() => {
+    fetchRestaurants()
+  }, []);
+
   return (
     <SafeAreaView style={styles.container}>
       <Flex direction="row" w="100%" bgColor="blue.300" h="10%" px="3">
@@ -16,8 +33,15 @@ const HomeStack = ({ navigation }) => {
         </Center>
       </Flex>
       <Box w="100%" h="full" px="3" pt="5">
-        <RestoCard navigation={navigation}/>
-        <RestoCard/>
+        {
+          restaurants ? (
+            <FlatList
+              data={restaurants}
+              keyExtractor={(item) => item.id}
+              renderItem={({item}) => <RestoCard data={item} navigation={navigation}/>}
+            />
+          ) : null
+        }
       </Box>
     </SafeAreaView>
   );

@@ -1,4 +1,4 @@
-import { VStack, Box, Divider, Heading, Input, Icon } from "native-base";
+import { Input, Icon } from "native-base";
 import { EvilIcons } from '@expo/vector-icons'; 
 
 const SearchBar = () => {
