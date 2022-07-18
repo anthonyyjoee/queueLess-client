@@ -22,7 +22,7 @@ export default function App() {
               headerShown: false,
               tabBarStyle: ((route) => {
                 const routeName = getFocusedRouteNameFromRoute(route) ?? ""
-                if (routeName === 'RestoDetail') return { display: "none" }
+                if ( routeName === 'RestoDetail' || routeName === 'RestoTable' ) return { display: "none" }
                 return
               })(route),
             })}

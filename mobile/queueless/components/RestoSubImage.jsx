@@ -4,7 +4,7 @@ import { TouchableOpacity } from "react-native";
 const RestoSubImage = ({ image, changeImage }) => {
   return (
       <TouchableOpacity onPress={() => changeImage(image)}>
-        <Image source={{ uri: image }} alt="Alternate Text" size="10" mb="1" mx={2}/>
+        <Image source={{ uri: image }} alt="Alternate Text" size="10" mb="1" mx={1}/>
       </TouchableOpacity>
   );
 };

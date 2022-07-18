@@ -83,5 +83,70 @@
       "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit quis, nobis consectetur reiciendis animi iusto, rerum aperiam odit ut illo enim accusantium odio! Sint enim corporis commodi modi cupiditate iste?",
       "RestaurantId": 2
     }
+  ],
+  "Tables": [
+    {
+      "id": 1,
+      "size": 2,
+      "name": "Table - 01",
+      "status": false,
+      "RestaurantId": 1
+    },
+    {
+      "id": 2,
+      "size": 2,
+      "name": "Table - 02",
+      "status": true,
+      "RestaurantId": 1
+    },
+    {
+      "id": 3,
+      "size": 4,
+      "name": "Table - 03",
+      "status": true,
+      "RestaurantId": 1
+    },
+    {
+      "id": 4,
+      "size": 6,
+      "name": "Table - 04",
+      "status": true,
+      "RestaurantId": 1
+    },
+    {
+      "id": 5,
+      "size": 4,
+      "name": "Table - 05",
+      "status": true,
+      "RestaurantId": 1
+    },
+    {
+      "id": 6,
+      "size": 4,
+      "name": "Table - 06",
+      "status": true,
+      "RestaurantId": 1
+    },
+    {
+      "id": 7,
+      "size": 2,
+      "name": "Table - 01",
+      "status": true,
+      "RestaurantId": 2
+    },
+    {
+      "id": 8,
+      "size": 4,
+      "name": "Table - 02",
+      "status": true,
+      "RestaurantId": 2
+    },
+    {
+      "id": 9,
+      "size": 6,
+      "name": "Table - 03",
+      "status": true,
+      "RestaurantId": 2
+    }
   ]
 }

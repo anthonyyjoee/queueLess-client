@@ -1,8 +1,9 @@
-import { Box, Flex, Text, Center, Image, Badge, FlatList } from "native-base";
+import { Box, Flex, Text, Center, Image, Badge, FlatList, Fab } from "native-base";
+import { KeyboardAwareScrollView } from 'react-native-keyboard-aware-scroll-view';
 import { StyleSheet, StatusBar, SafeAreaView, ScrollView } from "react-native";
 import { useEffect, useState } from "react";
 import axios from "axios";
-import { Ionicons } from "@expo/vector-icons";
+import { Ionicons, AntDesign, Entypo } from "@expo/vector-icons";
 import SearchBar from "../components/SearchBar";
 import RestoCard from "../components/RestoCard";
 
@@ -24,7 +25,8 @@ const HomeStack = ({ navigation }) => {
 
   return (
     <SafeAreaView style={styles.container}>
-      <Flex direction="row" w="100%" bgColor="blue.300" h="10%" px="3">
+      <Fab renderInPortal={false} shadow={2} bg="#E8AA42" size="sm" icon={<Entypo name="camera" size={20} color="white" />}/>
+      <Flex direction="row" w="100%" bgColor="#1F4690" h="10%" px="3">
         <Center w="87%" h="full" mr="1">
           <SearchBar />
         </Center>

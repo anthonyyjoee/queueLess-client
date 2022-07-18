@@ -7,10 +7,6 @@ const MenuCard = ({ navigation, data }) => {
   const [isOpen, setIsOpen] = useState(false);
   const height = useRef(new Animated.Value(1)).current;
 
-  const setCard = (prev) => {
-    return !prev;
-  };
-
   useEffect(() => {
     Animated.timing(height, {
       toValue: isOpen ? 1 : 0,
