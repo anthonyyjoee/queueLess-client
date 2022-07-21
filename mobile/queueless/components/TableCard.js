@@ -16,7 +16,7 @@ const TableCard = ({ navigation, data }) => {
         </Text>
       </Box>
       <Box w="20%" h="full" justifyContent="center" alignItems="center">
-        <Checkbox value={id} colorScheme="info"> </Checkbox>
+        <Checkbox value={id} colorScheme="info"></Checkbox>
       </Box>
     </Flex>
   );
