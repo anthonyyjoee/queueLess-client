@@ -1,0 +1,5 @@
+export const MOVIE_FETCH_SUCCESS = 'movies/fetch'
+export const CAST_FETCH_SUCCESS = 'casts/fetch'
+export const MOVIE_FETCH_SUCCESS_FOR_EDIT = 'movies/fetchforedit'
+export const LOADING_FOR_HOME = 'loading/home'
+export const LOADING_FOR_CAST = 'loading/cast'
