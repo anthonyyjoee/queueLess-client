@@ -6,7 +6,6 @@ import Register from './views/register.js'
 import Protection from './components/protection'
 import ProtectionToHome from './components/protectionToHome'
 import Menu from './views/menu.js'
-import History from './views/history.js'
 import Table from './views/table.js'
 import Booking from './views/booking.js'
 function App() {
